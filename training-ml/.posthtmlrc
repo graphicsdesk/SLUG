@@ -7,12 +7,60 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque aliquet rutrum ipsum, sed blandit justo fringilla quis. Nullam ut lectus eu leo commodo pellentesque. Quisque et leo ut massa ullamcorper egestas eu quis urna. Proin egestas vulputate leo non maximus. Ut in purus dolor. Mauris nunc urna, fermentum non condimentum at, vestibulum non neque. Donec ut condimentum orci, eget faucibus dui. Quisque aliquam enim at augue rutrum, at bibendum quam fringilla. Vestibulum a urna maximus, vulputate neque ut, scelerisque justo."
+          },
+          {
+            "type": "text",
+            "value": "Aliquam et odio efficitur est pulvinar luctus et sit amet purus. Donec rhoncus at turpis eu congue. Etiam et libero at velit pharetra sagittis eu hendrerit ligula. Pellentesque sem erat, dapibus et diam eget, lacinia elementum libero. Donec iaculis lacinia augue, non faucibus massa tristique in. Sed pharetra dolor ac sapien pellentesque lobortis. Ut mi ligula, molestie tincidunt mi id, rhoncus lobortis nisi. Aenean pellentesque feugiat justo porttitor pretium. Phasellus sed consectetur sem. Donec venenatis lectus metus, euismod tincidunt augue eleifend vitae. Etiam vitae blandit ipsum. Integer at risus id metus luctus eleifend a vel est. Donec hendrerit tincidunt orci, vel maximus purus mollis sollicitudin. Proin nec vulputate mauris, quis varius purus. Fusce molestie purus eros."
+          },
+          {
+            "type": "text",
+            "value": "Sed nec sapien non nunc euismod eleifend a faucibus ex. In aliquet purus massa, vitae elementum neque pellentesque eu. Nulla imperdiet metus urna, at dapibus dui venenatis sed. Fusce mi orci, varius ut condimentum id, placerat id libero. Aliquam odio erat, ultricies ac diam pretium, dignissim fringilla tortor. Quisque pellentesque, nulla id placerat tempor, dui odio dictum quam, quis condimentum lorem nulla ac urna. Ut dignissim urna ligula. Integer sed lorem efficitur, tristique orci eget, euismod diam."
+          },
+          {
+            "type": "text",
+            "value": "Aenean blandit suscipit cursus. Donec posuere sapien ac faucibus lobortis. Sed pretium vestibulum mi, sit amet ultrices sem convallis ut. Quisque tincidunt nisi tortor, non dignissim odio consequat in. Donec sem ante, sollicitudin sit amet mauris a, lacinia suscipit erat. Cras sed arcu purus. Maecenas quam ex, mollis at iaculis sed, ultrices non quam. Praesent in leo sit amet tortor auctor pellentesque. Sed tempor justo et libero convallis ornare."
+          },
+          {
+            "type": "text",
+            "value": "Praesent luctus a neque nec porttitor. Duis laoreet vitae metus quis vestibulum. Duis non semper est. Nullam porttitor vel nisl suscipit vehicula. Curabitur malesuada aliquet lacus, et finibus ante ullamcorper quis. Donec quis elit lorem. Nullam pulvinar lorem ac dolor consequat vestibulum. Nulla ut mi pellentesque, facilisis sem ut, egestas ipsum. Aliquam erat volutpat. Proin metus nibh, laoreet non dolor vel, placerat dignissim nunc. Fusce ac efficitur nulla, suscipit semper turpis."
+          },
+          {
+            "type": "text",
+            "value": "Leadin. Something to draw the reader in. Graphics is the only visuals and words desk at the Spectator."
+          },
+          {
+            "type": "text",
+            "value": "Nutgraf. What is the meat of the story? Why does this matter?"
+          },
+          {
+            "type": "text",
+            "value": "<i>City News Editor Tsehai Alfred can be contacted at </i><i>tsehai.alfred@columbiaspectator.com</i><i> Follow her on X </i><a href=\"https://x.com/tsehaialfred?lang=en\"><i>@TsehaiAlfred.</i></a><i> </i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Graphics Editor Matthew Lombardi can be contacted at matthew.lombardi</i><a href=\"mailto:jenny.ye@columbiaspectator.com\"><i>@columbiaspectator.com</i></a><i>. </i><i>Follow Spectator on X </i><a href=\"https://twitter.com/columbiaspec?lang=en\"><i>@ColumbiaSpec</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "Spectate Training",
+        "dek": "To teach individuals how to properly do this",
+        "date": "April 2, 2025",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/tsehai-alfred/\">Tsehai Alfred</a>",
+        "byline2": "Graphic by <a href=\"https://www.columbiaspectator.com/contributors/matthew-lombardi/\">Matthew Lombardi</a>",
+        "cover_asset": "https://giphy.com/gifs/bestfriends-cute-best-friends-bfas-1luYI2oI9nA8rjViv9",
+        "cover_caption": "Judy Goldstein / Senior Staff Photographer",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
         "USE_COVER_HED": false,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1eMiodwm2Mh4cFe0OZyDopzfW9PH-GmK9YgqX6R3oZh0/edit?tab=t.0"
       }
     }
   }
